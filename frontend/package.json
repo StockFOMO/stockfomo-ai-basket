@@ -1,0 +1,15 @@
+{
+  "name": "stockfomo-ai-basket-frontend-snapshot",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Partial source snapshot of StockFOMO AI Basket (not a full runnable monorepo).",
+  "license": "MIT",
+  "peerDependencies": {
+    "next": ">=14",
+    "react": ">=18",
+    "react-dom": ">=18",
+    "viem": ">=2",
+    "wagmi": ">=2",
+    "@rainbow-me/rainbowkit": ">=2"
+  }
+}

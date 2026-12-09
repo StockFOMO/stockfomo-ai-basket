@@ -1,0 +1,24 @@
+{
+  "chainId": 56,
+  "network": "bsc-mainnet",
+  "contract": "ThemeBasketRegistry",
+  "address": "0x23Fd34DCa386e19E9266C33Bc083D80d46a57070",
+  "deployTx": "0xe56c4925cca1c2dce9c30eccc4c861cdbf035429e0ec1b288b08e256c7ad8207",
+  "agentId": "0x60B9262456dE011F7d15a54CdD8c48bAaa8B022F",
+  "recipeIds": "0-indexed",
+  "bscscanAddress": "https://bscscan.com/address/0x23Fd34DCa386e19E9266C33Bc083D80d46a57070",
+  "bscscanTx": "https://bscscan.com/tx/0xe56c4925cca1c2dce9c30eccc4c861cdbf035429e0ec1b288b08e256c7ad8207",
+  "sourcify": {
+    "match": "exact_match",
+    "runtimeMatch": "exact_match",
+    "creationMatch": "exact_match",
+    "verifiedAtUTC": "2026-12-07T00:19:02Z",
+    "repo": "https://repo.sourcify.dev/contracts/full_match/56/0x23Fd34DCa386e19E9266C33Bc083D80d46a57070/",
+    "lookup": "https://sourcify.dev/#/lookup/0x23Fd34DCa386e19E9266C33Bc083D80d46a57070"
+  },
+  "bscscanVerificationNote": "Not claimed as BscScan Verified in this repository. Sourcify exact_match is documented above.",
+  "compiler": "0.8.39",
+  "optimizerRuns": 200,
+  "viaIR": true,
+  "evmVersion": "cancun"
+}
